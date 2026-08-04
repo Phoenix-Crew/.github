@@ -1,4 +1,4 @@
-# 📋 Gestor de Tareas - Proyecto Formativo SENA
+#  Gestor de Tareas - Proyecto Formativo SENA
 
 **Programa:** Técnico en Programación de Software (Código: 3315656)
 **Proyecto:** Construcción de software integrador de tecnologías orientadas a servicios
@@ -7,7 +7,7 @@
 
 ---
 
-## 🧭 ¿De qué va todo esto?
+##  ¿De qué va todo esto?
 
 Imagina que estás en una oficina y necesitas organizar las tareas de tu equipo. Podrías usar papel y lápiz, pero ¿qué pasa cuando trabajan 20 personas desde distintas ciudades? Ahí es donde entra la tecnología.
 
@@ -17,7 +17,7 @@ A lo largo de este proceso formativo, hemos construido paso a paso una solución
 
 ---
 
-## 🧱 ¿Qué aprendimos en el camino?
+##  ¿Qué aprendimos en el camino?
 
 ### 1. API y Verbos HTTP — El idioma de las aplicaciones
 
@@ -169,7 +169,7 @@ Esto no es un adorno: es exactamente cómo se trabaja en la industria.
 
 ---
 
-## 🧠 ¿Qué hay detrás de cada funcionalidad?
+##  ¿Qué hay detrás de cada funcionalidad?
 
 ### Cuando escribes un título y haces clic en "Guardar tarea"...
 
@@ -197,7 +197,7 @@ Este proyecto se desarrolló de forma colaborativa:
 
 ---
 
-## 📈 ¿Qué logramos con todo esto?
+##  ¿Qué logramos con todo esto?
 
 - Una aplicación web **funcional** que gestiona tareas de principio a fin
 - Código **organizado** que cualquier compañero puede entender y mantener
@@ -209,7 +209,7 @@ Pero más importante: aprendimos que el desarrollo de software no es solo escrib
 
 ---
 
-## 📚 Referencias
+##  Referencias
 
 - [MDN Web Docs - Fetch API](https://developer.mozilla.org/es/docs/Web/API/Fetch_API)
 - [MDN Web Docs - DOM](https://developer.mozilla.org/es/docs/Web/API/Document_Object_Model)
